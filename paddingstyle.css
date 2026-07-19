@@ -1,3 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Padding & Margin</title>
+    <link rel="stylesheet" href="paddingstyle.css">
+</head>
+<body>
+
+<header>Header</header>
+
+<main>
+    <div class="box">Content Box</div>
+
+    <div class="parent">
+        Parent
+        <div class="child">Child</div>
+    </div>
+</main>
+
+<footer>Footer</footer>
+
+</body>
+</html>
+
+<<<<<<< style padding css>>>
 body{
     margin:20px;
     font-family:Arial;
